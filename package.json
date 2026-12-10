@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "@swapnil454/tracepilot": "^0.2.2"
+    "@swapnil454/tracepilot": "^0.2.15"
   },
   "devDependencies": {
     "@eslint/js": "^9.30.1",
