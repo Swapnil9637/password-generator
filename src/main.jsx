@@ -2,9 +2,12 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import './index.css'
+import { TracePilotProvider } from '@swapnil454/tracepilot/react';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <App />
+    <TracePilotProvider token="6b1aa93aed7bb92dd5e970f9" serviceName="password-generator" environment="production">
+      <App />
+    </TracePilotProvider>
   </React.StrictMode>,
 )
